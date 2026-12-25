@@ -1,16 +1,16 @@
-# Multi-Level Roadmap & Gantt Template (Excel)
+# 🟦🟩🟨🟥 Multi-Level Roadmap & Gantt Template (Excel)
 
 
-**English** | [Français](README.fr.md)
+** 🇬🇧 English** | [ 🇫🇷 Français](README.fr.md)
 
 A formula-driven Excel workbook that turns a single task register into a **quarterly multi-level Gantt chart**, a **strategic action map** and a **management dashboard**, with progress consolidated automatically from micro-tasks up to themes. No macros, no add-ins.
 
 > All data in the workbook is **fictitious** (a generic cyber-resilience programme) and serves only to illustrate the structure.
 
-![Dashboard](screenshots/dashboard.png)
-![Gantt](screenshots/gantt.png)
+![Dashboard](dashboard.png)
+![Gantt](gantt.png)
 
-## Key features
+## 🎯Key features
 
 - **Flexible hierarchy**: structure is driven only by `Parent ID` (up to 12 levels, depth may differ from one theme to another).
 - **Automatic consolidation**: equal weighting between direct children, rolled up micro-task → subtask → task → theme → dashboard. No circular references.
@@ -20,7 +20,7 @@ A formula-driven Excel workbook that turns a single task register into a **quart
 - **Built-in controls**: 26 consistency checks (blocking errors and warnings) with a global status shown on the dashboard.
 - **Scalable**: about 1,800 task rows, 100 themes, 500 actions in the action map, up to 60 quarters, configurable horizon.
 
-## Workbook structure
+## 🏗️ Workbook structure
 
 | Sheet | Purpose |
 |---|---|
@@ -34,7 +34,7 @@ A formula-driven Excel workbook that turns a single task register into a **quart
 | `README` | In-workbook user guide |
 | `LISTS` | Technical sheet (dynamic lists, filter calculations), do not edit |
 
-## Quick start
+## ▶️ Quick start
 
 1. Open `Roadmap_Gantt_Scalable_Template.xlsx` in Excel (see compatibility below).
 2. In `THEMES`, replace the sample themes with your own (unique ID and name each).
@@ -44,14 +44,15 @@ A formula-driven Excel workbook that turns a single task register into a **quart
 
 Do not edit the calculated columns (marked `(calc)`) or the `LISTS` sheet.
 
-## Compatibility
+## 🛠️ Stack technique
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
+
+## ⚙️ Compatibility
 
 Standard Excel formulas and structured tables, no macros. Uses `MINIFS` / `MAXIFS`, so **Excel 2019 / Microsoft 365 or later** is required. Formulas were also validated with LibreOffice (262,000+ formulas, zero errors).
 
-## Author
+## 👤  Author
 
-Nimrod Ndoudi, cybersecurity and IT audit / GRC. Portfolio: https://ndoudinimrod.github.io
+**Nimrod NDOUDI** — [LinkedIn](https://www.linkedin.com/in/nimrod-ndoudi) · [Portfolio](https://ndoudinimrod.github.io/) 
 
-## License
-
-Add the license of your choice (for example MIT) before publishing.
