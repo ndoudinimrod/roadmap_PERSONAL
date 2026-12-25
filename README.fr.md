@@ -1,17 +1,17 @@
-# Modèle Excel de Roadmap & Gantt multi-niveaux
+# 🟦🟩🟨🟥 Modèle Excel de Roadmap & Gantt multi-niveaux
 
 
-[English](README.md) | **Français**
+[ 🇬🇧 English](README.md) | **🇫🇷 Français**
 
 
 Classeur Excel piloté par formules qui transforme un unique registre de tâches en **Gantt trimestriel multi-niveaux**, en **carte des actions stratégiques** et en **tableau de bord de pilotage**, avec une progression consolidée automatiquement des micro-tâches jusqu'aux thèmes. Sans macro ni complément.
 
 > Toutes les données du classeur sont **fictives** (un programme générique de cyber-résilience) et servent uniquement à illustrer la structure.
 
-![Tableau de bord](screenshots/dashboard.png)
-![Gantt](screenshots/gantt.png)
+![Tableau de bord](dashboard.png)
+![Gantt](gantt.png)
 
-## Fonctionnalités clés
+## 🎯Fonctionnalités clés
 
 - **Hiérarchie libre** : la structure repose uniquement sur le `Parent ID` (jusqu'à 12 niveaux, profondeur variable selon les thèmes).
 - **Consolidation automatique** : pondération égale entre enfants directs, remontée micro-tâche → sous-tâche → tâche → thème → dashboard, sans référence circulaire.
@@ -21,7 +21,7 @@ Classeur Excel piloté par formules qui transforme un unique registre de tâches
 - **Contrôles intégrés** : 26 contrôles de cohérence (erreurs bloquantes et avertissements) avec statut global sur le dashboard.
 - **Scalable** : environ 1 800 lignes de tâches, 100 thèmes, 500 actions dans l'action map, jusqu'à 60 trimestres, horizon paramétrable.
 
-## Structure du classeur
+## 🏗️ Structure du classeur
 
 | Feuille | Rôle |
 |---|---|
@@ -35,7 +35,7 @@ Classeur Excel piloté par formules qui transforme un unique registre de tâches
 | `README` | Guide d'utilisation intégré |
 | `LISTS` | Feuille technique (listes dynamiques, calculs de filtres), à ne pas modifier |
 
-## Démarrage rapide
+## ▶️Démarrage rapide
 
 1. Ouvrir `Roadmap_Gantt_Scalable_Template.xlsx` dans Excel (voir compatibilité).
 2. Dans `THEMES`, remplacer les thèmes d'exemple par les vôtres (ID et nom uniques).
@@ -45,14 +45,16 @@ Classeur Excel piloté par formules qui transforme un unique registre de tâches
 
 Ne pas modifier les colonnes calculées (marquées `(calc)`) ni la feuille `LISTS`.
 
-## Compatibilité
+## 🛠️ Stack technique
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
+
+## ⚙️ Compatibilité
 
 Formules Excel standard et tableaux structurés, sans macro. Utilise `MINIFS` / `MAXIFS` : **Excel 2019 / Microsoft 365 ou plus récent** requis. Formules également validées avec LibreOffice (plus de 262 000 formules, zéro erreur).
 
-## Auteur
+## 👤 Auteur
 
-Nimrod Ndoudi, cybersécurité et audit IT / GRC. Portfolio : https://ndoudinimrod.github.io
+**Nimrod NDOUDI** — [LinkedIn](https://www.linkedin.com/in/nimrod-ndoudi) · [Portfolio](https://ndoudinimrod.github.io/) 
 
-## Licence
 
-Ajouter la licence de votre choix (par exemple MIT) avant publication.
